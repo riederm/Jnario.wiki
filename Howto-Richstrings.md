@@ -15,4 +15,16 @@ By default the XbaseWithRichstrings-grammar adds the Richstring rule to the XStr
 	    registerGenModelFile = "platform:/resource/org.jnario.xbase.richstring/model/XbaseRichString.genmodel"
 	}
 
+    bean = StandaloneSetup {
+        ...
+	registerEcoreFile = "platform:/resource/org.jnario.xbase.richstring/model/XbaseRichString.ecore"
+    }
 
+## Important classes to extend
+
+* org.jnario.xbase.richstring.conversion.XbaseWithRichstringValueConverterService
+* org.jnario.xbase.richstring.XbaseWithRichstringCompiler
+* org.jnario.xbase.richstring.ui.highlighting.XbaseWithRichstringHighlightingCalculator
+* org.jnario.ui.highlighting.RichStringAwareTokenScanner (**bind!**)
+* org.jnario.ui.highlighting.TokenToAttributeIdMapper (**bind!**)
+* org.jnario.xbase.richstring.validation.XbaseWithRichstringJavaValidator
